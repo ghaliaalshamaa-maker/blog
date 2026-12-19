@@ -1,5 +1,7 @@
 import "./header.css";
 import { useState } from "react";
+import { Link } from "react-router-dom";
+import Button from "./Button/button";
 const  Header= ()=>{
     const [menuOpen, setMenuOpen] = useState(false);
     return (
@@ -11,29 +13,29 @@ const  Header= ()=>{
                 </div>
             </div>
    
-      <nav className="navbar" style={{clipath: menuOpen && "polygon(0 0, 100% 0, 100% 100%, 0 100%)"}}>
+    <nav className={`navbar ${menuOpen ? "active" : ""}`}>
         <ul className="nav-list">
           <li>
-            <a href="/" className="nav-link">Home</a>
+            <Link to="/" className="nav-link" onClick={() => setMenuOpen(false)}>Home</Link>
           </li>
 
           <li>
-            <a href="/explore" className="nav-link">Explore</a>
+            <Link to="/explore" className="nav-link" onClick={() => setMenuOpen(false)}>Explore</Link>
           </li>
 
           <li>
-            <a href="/categories" className="nav-link">Categories</a>
+            <Link to="/categories" className="nav-link" onClick={() => setMenuOpen(false)}>Categories</Link>
           </li>
 
           <li>
-            <a href="/writers" className="nav-link">Writers</a>
+            <Link to="/writers" className="nav-link" onClick={() => setMenuOpen(false)}>Writers</Link>
           </li>
         </ul>
       </nav>
             <div className="header-right">
-            <a href="/search" className="search-button"><i className="bi bi-search"></i></a>
-Sign            <a href="/login" className="login-button"><button>Login</button></a>
-            <a href="/signup" className="signup-button"><button>sign up</button></a>
+            <Link to="/search" className="search-button" aria-label="Search" onClick={() => setMenuOpen(false)}><i className="bi bi-search"></i></Link>
+          <Button to="/login" variant="header-outline" onClick={() => setMenuOpen(false)}>Login</Button>
+          <Button to="/signup" variant="header-primary" onClick={() => setMenuOpen(false)}>Sign up</Button>
 
             </div>
         </header>

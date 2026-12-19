@@ -14,6 +14,12 @@
     width: 200px;
       height: auto;
     object-fit: contain;
+     display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.header-menu {
+    display: none;
 }
 
 /* Navbar */
@@ -64,57 +70,55 @@
      transition: var(--main-transition);
      cursor: pointer;
 }
-.login-button {
-    padding: 8px 10px;
-    border: 1px solid var(--primary-color);
-    border-radius: 7px;
-    background-color: transparent;
-    color: var(--primary-color);
-    font-size: 16px;
-    font-weight: 500;
-   
-    transition: var(--main-transition);
-}
-.signup-button {
-    padding: 8px 10px;
-    border: 1px solid var(--primary-color);
-    border-radius: 7px;
-    background-color: var( --coral-color);
-    color: var(--main-color);
-    font-size: 16px;
-    font-weight: 500;
-    
-    transition: var(--main-transition);
-}
-.login-button:hover,.search-button:hover {
+.search-button:hover {
    background-color: transparent;
     border-color: var(--primary-color);
     color: var(--primary-color);
     transform: translateY(-2px);
 }
-
-.signup-button:hover {
-    background-color: #E95E40;
-    border-color: #E95E40;
-    color: var(--white-color);
-    transform: translateY(-2px);
-}
 /*media queries*/
-@media (max-width: 99px) {
+@media (max-width: 990px) {
+    .header {
+        padding: 0 15px;
+        height: 70px;
+    }
+    .logo {
+        width: 150px;
+    }
     .header-left {
        flex-direction: row-reverse;
+    }
+    .header-right {
+        gap: 10px;
     }
     .header-menu {
         display: block;
         margin-right: 20px;
     
     }
-    .navbar{
-       position:absolute;
-       left:0;
-       top:100%;
-       width:100%;
-       background-color: var(--main-color); 
-    }
+    .nav-list {
+    gap: 15px;
+    padding: 5px 0;
+}
+.navbar {
+    position: absolute;
+    left: 10px;
+    top: 60px;
+    width: 100%;
+    background-color: var(--main-color);
+    transform: translateY(-15px);
+    opacity: 0;
+    visibility: hidden;
+    transition: 
+        transform 0.3s ease,
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+}
+
+.navbar.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+}
 
 }

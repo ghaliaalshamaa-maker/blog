@@ -1,0 +1,19 @@
+
+.home-hero-line {
+  display: block;
+  width: clamp(180px, 28vw, 275px);
+  height: auto;
+  margin: 0.25rem 0 1rem;
+}
+.home-hero-header{
+  display: flex;
+  
+}
+.home-hero-img{
+  width:40%;
+  height: auto; 
+
+}
+.home-hero-text{
+  
+}
