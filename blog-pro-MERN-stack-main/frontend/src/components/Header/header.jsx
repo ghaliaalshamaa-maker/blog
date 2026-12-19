@@ -34,8 +34,11 @@ const  Header= ()=>{
       </nav>
             <div className="header-right">
             <Link to="/search" className="search-button" aria-label="Search" onClick={() => setMenuOpen(false)}><i className="bi bi-search"></i></Link>
-          <Button to="/login" variant="header-outline" onClick={() => setMenuOpen(false)}>Login</Button>
+            
+            <Button to="/login" variant="header-outline"  onClick={() => setMenuOpen(false)}>Login</Button>
           <Button to="/signup" variant="header-primary" onClick={() => setMenuOpen(false)}>Sign up</Button>
+           
+
 
             </div>
         </header>

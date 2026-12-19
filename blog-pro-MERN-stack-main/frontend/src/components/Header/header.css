@@ -66,10 +66,12 @@
       gap: 20px;
 }
 .search-button{
-    font-size: 20px;
+    margin-top: 25px;
+    font-size: 30px;
      transition: var(--main-transition);
      cursor: pointer;
 }
+
 .search-button:hover {
    background-color: transparent;
     border-color: var(--primary-color);

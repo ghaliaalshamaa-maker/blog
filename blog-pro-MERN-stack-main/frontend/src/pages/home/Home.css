@@ -1,19 +1,227 @@
+.home {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+
+  background: var(--main-color);
+ 
+}
+
+.home-hero-header {
+  display: flex;
+  align-items: center;
+  gap: 200px;
+justify-content: center;
+padding: 0 100px;
+  width: min(100%, 1440px);
+  min-height: 540px;
+  margin: 0 auto;
+}
+
+
+.home-hero-text > p:first-child {
+  margin-bottom: 20px;
+  color: var(--primary-color);
+  font-size: clamp(0.9rem, 1.3vw, 1.15rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.home-hero-heading {
+  margin: 0;
+  color: var(--primary-color);
+  font-family: var(--heading-font);
+  font-size: clamp(3.2rem, 5.3vw, 5rem);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 0.91;
+}
 
 .home-hero-line {
   display: block;
-  width: clamp(180px, 28vw, 275px);
+  width: clamp(190px, 36vw, 360px);
   height: auto;
-  margin: 0.25rem 0 1rem;
+  margin: 14px 0 22px;
 }
-.home-hero-header{
-  display: flex;
-  
-}
-.home-hero-img{
-  width:40%;
-  height: auto; 
 
+.home-hero-paragraph {
+  max-width: 520px;
+  margin: 0;
+  color: var(--primary-color);
+  font-size: clamp(1rem, 1.45vw, 1.2rem);
+  line-height: 1.65;
 }
-.home-hero-text{
+
+.home-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 26px;
+}
+
+.home-hero-buttons .custom-button {
+  min-height: 50px;
+  padding: 11px 24px;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.home-hero-buttons .primary {
+  border-color: var(--coral-color);
+  background: var(--coral-color);
+  color: var(--white-color);
+}
+
+.home-hero-buttons .primary:hover {
+  transform: translateY(-2px);
+  background: #e95e40;
+}
+
+.home-hero-buttons .outline {
+  border: 2px solid #c7cbd0;
+  background: transparent;
+  color: var(--primary-color);
+}
+
+.home-hero-buttons .outline:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary-color);
+}
+.home-hero-text {
+    flex: 0 1 580px;
+    min-width: 0;
+}
+
+.home-hero-image {
+    flex: 0 1 450px;
+    min-width: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   
+}
+
+.home-hero-img {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  object-fit: contain;
+ 
+  
+}
+
+@media (max-width: 760px) {
+  .home {
+    min-height: auto;
+    padding: 44px 24px 56px;
+  }
+
+  .home-hero-header {
+    min-height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 36px;
+  }
+
+  .home-hero-text {
+    flex-basis: auto;
+  }
+
+  .home-hero-heading {
+    font-size: clamp(2.8rem, 10vw, 4.4rem);
+  }
+
+  .home-hero-image {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .home-hero-img {
+    width: min(100%, 420px);
+    margin: 0 auto;
+  }
+}
+.trending-section {
+    margin-top: 50px;
+}
+
+.trending-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.trending-header h2 {
+    font-size: 2rem;
+}
+
+.view-all {
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+@media (max-width: 420px) {
+  .home-hero-buttons {
+    gap: 12px;
+  }
+
+  .home-hero-buttons .custom-button {
+    min-height: 46px;
+    padding: 10px 17px;
+    font-size: 0.9rem;
+  }
+}
+
+.trending-section {
+    width: min(100%, 1440px);
+    margin: 30px auto 60px;
+    padding: 0 30px;
+}
+
+.trending-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.trending-header h2 {
+    font-size: 2rem;
+}
+
+.view-all {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.trending-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .trending-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .trending-section {
+        padding: 0 20px;
+    }
+
+    .trending-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trending-header h2 {
+        font-size: 1.5rem;
+    }
 }
