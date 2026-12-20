@@ -208,20 +208,25 @@ button {
    ===================================== */
 
 html::-webkit-scrollbar {
-  width: 10px;
+  width: 8px;
 }
 
 html::-webkit-scrollbar-track {
-  background-color: var(--soft-color);
+  background-color: var(--main-color);
 }
 
 html::-webkit-scrollbar-thumb {
-  background-color: var(--secondary-color);
+  background-color: #c8bbaa;
   border-radius: var(--border-radius-pill);
 }
 
 html::-webkit-scrollbar-thumb:hover {
-  background-color: var(--coral-color);
+  background-color: #a99a86;
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #c8bbaa var(--main-color);
 }
 
 

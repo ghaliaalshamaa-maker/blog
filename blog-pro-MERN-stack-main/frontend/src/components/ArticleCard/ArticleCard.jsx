@@ -1,3 +1,4 @@
+import Button from "../Header/Button/button";
 import "./ArticleCard.css";
 const ArticleCard = (props) => {
     return (
@@ -20,7 +21,7 @@ const ArticleCard = (props) => {
                     <span>·</span>
                     <span>{props.readTime} min read</span>
                 </div>
-
+<Button to="/" variant="header-outline">Read more</Button>
             </div>
 
         </article>

@@ -1,4 +1,5 @@
 import Button from "../../components/Header/Button/button";
+import { Link } from "react-router-dom";
 import "./Home.css";
 import ArticleCard from "../../components/ArticleCard/ArticleCard";
 const Home = () => {
@@ -37,9 +38,9 @@ const Home = () => {
     <div className="trending-header">
         <h2>Trending Articles</h2>
 
-        <a href="/explore" className="view-all">
+        <Link to="/explore" className="view-all">
             View All →
-        </a>
+        </Link>
     </div>
     <div className="trending-grid">
 <ArticleCard
