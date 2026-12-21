@@ -1,6 +1,7 @@
 import Button from "../../components/Header/Button/button";
 import { Link } from "react-router-dom";
 import "./Home.css";
+import posts from "../../dummyData";
 import ArticleCard from "../../components/ArticleCard/ArticleCard";
 const Home = () => {
   return (
@@ -43,35 +44,12 @@ const Home = () => {
         </Link>
     </div>
     <div className="trending-grid">
-<ArticleCard
-    title="The Art of Slow Travel"
-    category="Travel"
-        categoryColor="category-travel"
-    author="Lina Haddad"
-    readTime="8"
-    image="/images/articles/article-1.png"
-  imageauther="/images/avatars/avatar-1.png"
-/>
-
-<ArticleCard
-    title="Small Habits for a Happier Mind"
-    category="Lifestyle"
-       categoryColor="category-lifestyle"
-    author="Omar Ali"
-    readTime="6"
-    image="/images/articles/article-2.png"
-      imageauther="/images/avatars/avatar-2.png"
-/>
-
-<ArticleCard
-    title="A Weekend in Cinque Terre"
-    category="Culture"
-    categoryColor="category-culture"
-    author="Sara Nabil"
-    readTime="9"
-    image="/images/articles/article-3.png"
-      imageauther="/images/avatars/avatar-3.png"
-/>
+    {posts.slice(0,3).map((post) => (
+        <ArticleCard
+            key={post.id}
+            {...post}
+        />
+    ))}
     </div>
 
 </section>

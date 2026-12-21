@@ -17,37 +17,53 @@
 .article-image {
     position: relative;
     width: 100%;
-    height: 185px;
+    aspect-ratio: 4 / 3;
+    overflow: visible;
 }
 
 .article-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center;
+    border-radius: 17px 17px 0 0;
 }
 
 /* Category */
 .article-category {
     position: absolute;
-    bottom: -12px;
+    bottom: -11px;
     left: 18px;
-    padding: 6px 16px;
+    z-index: 1;
+    padding: 5px 12px;
     border-radius: 30px;
- 
-    color: var(--primary-color);
+    color: #172033;
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 0.78rem;
 }
+
+.category-technology {
+    background-color: #d9c2ff;
+}
+
 .category-travel {
-    background-color: #F4B8D3;
+    background-color: #ffd75e;
 }
 
 .category-lifestyle {
-    background-color: var(--lime-color);
+    background-color: #d9f33f;
+}
+
+.category-health {
+    background-color: #ffc9bd;
 }
 
 .category-culture {
-    background-color: #DCC5F2;
+    background-color: #d9c1ee;
+}
+
+.category-design {
+    background-color: #bfe2ff;
 }
 
 /* Content */
@@ -79,4 +95,12 @@
 
 .article-author span {
     white-space: nowrap;
+}
+.read-more-btn {
+    width: 150px;
+    height: auto;
+    margin: 30px 15px 5px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }

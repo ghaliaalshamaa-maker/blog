@@ -60,6 +60,11 @@
 .nav-link:hover::after {
     width: 100%;
 }
+
+
+
+
+
 .header-right {
     display: flex;
   align-items: center;
@@ -101,12 +106,15 @@
     .nav-list {
     gap: 15px;
     padding: 5px 0;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 .navbar {
     position: absolute;
     left: 10px;
     top: 60px;
     width: 100%;
+    padding: 10px 15px;
     background-color: var(--main-color);
     transform: translateY(-15px);
     opacity: 0;
@@ -115,6 +123,10 @@
         transform 0.3s ease,
         opacity 0.3s ease,
         visibility 0.3s ease;
+}
+
+.nav-list li {
+    font-size: 16px;
 }
 
 .navbar.active {

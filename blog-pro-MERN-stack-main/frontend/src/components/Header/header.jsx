@@ -24,11 +24,11 @@ const  Header= ()=>{
           </li>
 
           <li>
-            <Link to="/categories" className="nav-link" onClick={() => setMenuOpen(false)}>Categories</Link>
+            <Link to="/create-post" className="nav-link nav-link-create" onClick={() => setMenuOpen(false)}>Create Post</Link>
           </li>
 
           <li>
-            <Link to="/writers" className="nav-link" onClick={() => setMenuOpen(false)}>Writers</Link>
+            <Link to="/admin-dashboard" className="nav-link" onClick={() => setMenuOpen(false)}>Admin Dashboard</Link>
           </li>
         </ul>
       </nav>

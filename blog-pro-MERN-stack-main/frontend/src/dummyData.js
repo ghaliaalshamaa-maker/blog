@@ -1,112 +1,81 @@
-export const posts = [
+const posts = [
     {
-        _id: 1,
-        title: "BMW",
-        description: "About BMW",
-        category: "cars",
-        image: "/images/bmw.jpg",
-        likes: [1,2],
-        createdAt: "Fri Nov 04 2022",
-        user: {
-            username: "Youssef Abbas",
-            image: "/images/user-avatar.png"
-        },
+        id: "1",
+        title: "The Art of Slow Travel",
+        category: "Travel",
+        categoryColor: "category-travel",
+        author: "Lina Haddad",
+        readTime: 8,
+        image: "/images/articles/article-1.png",
+        imageauther: "/images/avatars/avatar-1.png",
+        content: "Here is the content of the first article..."
     },
     {
-        _id: 2,
-        title: "JavaScript",
-        description: "About JavaScript",
-        category: "programming",
-        image: "/images/javascript.jpeg",
-        likes: [1,2,3,4],
-        createdAt: "Sun Oct 06 2021",
-        user: {
-            username: "Hasan",
-            image: "/images/user-avatar.png"
-        }
+        id: "2",
+        title: "Small Habits for a Happier Mind",
+        category: "Lifestyle",
+        categoryColor: "category-lifestyle",
+        author: "Omar Ali",
+        readTime: 6,
+        image: "/images/articles/article-2.png",
+        imageauther: "/images/avatars/avatar-2.png",
+        content: "Here is the content of the second article..."
     },
     {
-        _id: 3,
-        title: "good destination for summer",
-        description: "About Travelling",
-        category: "travelling",
-        image: "/images/istanbul.jpg",
-        likes: [],
-        createdAt: "Fri Oct 08 2021",
-        user: {
-            username: "Ali",
-            image: "/images/user-avatar.png"
-        }
+        id: "3",
+        title: "A Weekend in Cinque Terre",
+        category: "Culture",
+        categoryColor: "category-culture",
+        author: "Sara Nabil",
+        readTime: 9,
+        image: "/images/articles/article-4.png",
+        imageauther: "/images/avatars/avatar-3.png",
+        content: "Here is the content of the third article..."
     },
     {
-        _id: 4,
-        title: "Nanga Parbat",
-        description: "About Nanga Parbat",
-        category: "nature",
-        image: "/images/nangaparbat.jpg",
-        likes: [1,2,3,4,5],
-        createdAt: "Mon Jul 06 2022",
-        user: {
-            username: "Youssef Abbas",
-            image: "/images/user-avatar.png"
-        },
-    },
-    {
-        _id: 5,
-        title: "Baghdad",
-        description: "About Baghdad",
-        category: "travelling",
-        image: "/images/baghdad.jpg",
-        likes: [1,2,3],
-        createdAt: "Fri Oct 12 2022",
-        user: {
-            username: "Hasan",
-            image: "/images/user-avatar.png"
-        }
-    },
-    {
-        _id: 6,
-        title: "Turkish Coffee",
-        description: "About Turkish Coffee",
-        category: "coffee & tea",
-        image: "/images/coffee.jpg",
-        likes: [1],
-        createdAt: "Fri Oct 21 20222",
-        user: {
-            username: "Ali",
-            image: "/images/user-avatar.png"
-        }
-    },
+    id: "4",
+    title: "The Future of Technology and AI",
+    category: "Technology",
+    categoryColor: "category-technology",
+    author: "Sara Nabil",
+    readTime: 7,
+    image: "/images/articles/article-5.png",
+    imageauther: "/images/avatars/avatar-3.png",
+    content: "Technology is changing the way we live, work, and communicate. From artificial intelligence to smart devices, the future offers endless possibilities..."
+},
+{
+    id: "5",
+    title: "Finding Balance in a Busy World",
+    category: "Health",
+    categoryColor: "category-health",
+    author: "Lina Haddad",
+    readTime: 5,
+    image: "/images/articles/article-6.png",
+    imageauther: "/images/avatars/avatar-1.png",
+    content: "In a world that never seems to slow down, finding balance has become more important than ever. Small daily habits can help us create a healthier and happier lifestyle..."
+},
+{
+    id: "6",
+    title: "The Beauty of Minimal Design",
+    category: "Design",
+    categoryColor: "category-design",
+    author: "Omar Ali",
+    readTime: 6,
+    image: "/images/articles/article-7.png",
+    imageauther: "/images/avatars/avatar-2.png",
+    content: "Minimal design is more than just simplicity. It is about creating meaningful experiences through thoughtful details, balanced spaces, and intentional choices..."
+}
 ];
-
-
 export const categories = [
-    {
-        _id: 1,
-        title: 'travelling',
-    },
-    {
-        _id: 2,
-        title: 'music',
-    },
-    {
-        _id: 3,
-        title: 'programming',
-    },
-    {
-        _id: 4,
-        title: 'cars',
-    },
-    {
-        _id: 5,
-        title: 'nature',
-    },
-    {
-        _id: 6,
-        title: 'coffee & tea',
-    },
-    {
-        _id: 7,
-        title: 'football',
-    },
-]
+    "All",
+    "Technology",
+    "Lifestyle",
+    "Travel",
+    "Health",
+    "Culture",
+    "Design"
+];
+export default posts;
+
+
+
