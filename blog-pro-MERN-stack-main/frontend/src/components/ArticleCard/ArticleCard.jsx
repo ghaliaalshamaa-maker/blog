@@ -1,5 +1,6 @@
 import Button from "../Header/Button/button";
 import "./ArticleCard.css";
+import posts from "../../dummyData";
 const ArticleCard = (props) => {
     return (
         <article className="article-card">

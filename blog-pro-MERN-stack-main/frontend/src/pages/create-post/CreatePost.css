@@ -1,0 +1,288 @@
+
+.createPost {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  max-width: 1250px;
+  min-height: 650px;
+  margin: 0 auto 70px;
+  padding: 35px 50px 55px;
+  color: #171722;
+  border-radius: 20px;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.creat-header {
+  margin-bottom: 38px;
+}
+
+.creat-header .title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.creat-header .title h1 {
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin: 0;
+  color: #171722;
+}
+
+.creat-header .title img {
+  width: 48px;
+  height: auto;
+  object-fit: contain;
+}
+
+.creat-header p {
+  margin: 8px 0 0;
+  font-size: 16px;
+  color: #55515a;
+}
+
+/* ==========================
+   FORM LAYOUT
+========================== */
+
+.create-post-form {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  column-gap: 35px;
+  row-gap: 20px;
+  align-items: start;
+}
+
+.form-left,
+.form-right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group > label:first-child {
+  font-size: 16px;
+  font-weight: 700;
+  color: #24232b;
+}
+
+/* ==========================
+   TITLE INPUT
+========================== */
+
+.form-group input[type="text"] {
+  width: 100%;
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid #e6dfdc;
+  border-radius: 12px;
+  background: #fffdfc;
+  font-family: inherit;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.form-group input[type="text"]::placeholder {
+  color: #aaa4a1;
+}
+
+.form-group input[type="text"]:focus,
+.form-group select:focus {
+  border-color: #e97851;
+  box-shadow: 0 0 0 3px rgba(233, 120, 81, 0.10);
+}
+
+/* ==========================
+   CATEGORY SELECT
+========================== */
+
+.form-group select {
+  width: 100%;
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid #e6dfdc;
+  border-radius: 12px;
+  background: #fffdfc;
+  color: #77716e;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+/* ==========================
+   COVER IMAGE UPLOAD
+========================== */
+
+.upload-box {
+  min-height: 170px;
+  border: 1.5px dashed #d8c9e9;
+  border-radius: 13px;
+  background: #fff7f8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.upload-box:hover {
+  border-color: #aa85d7;
+  background: #fcf3ff;
+}
+
+.upload-box i {
+  font-size: 42px;
+  color: #8872bd;
+}
+
+.upload-box strong {
+  font-size: 16px;
+  color: #272431;
+}
+
+.upload-box span {
+  font-size: 13px;
+  color: #77717b;
+}
+
+.upload-box small {
+  font-size: 12px;
+  color: #99919b;
+}
+
+.upload-box input[type="file"] {
+  display: none;
+}
+
+/* ==========================
+   CONTENT AREA
+   Keep your current editor styling
+========================== */
+
+.form-right textarea {
+  width: 100%;
+  min-height: 355px;
+  padding: 16px;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.7;
+  resize: vertical;
+  border: 1px solid #e6dfdc;
+
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.form-actions {
+  grid-column: 2;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+  margin-top: -30px;
+}
+
+.form-actions button {
+  min-width: 135px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.form-actions button:first-child {
+  background: #fff;
+  border: 1px solid #d7d0cc;
+  color: #25232b;
+}
+
+.form-actions button:first-child:hover {
+  background: #f5efeb;
+}
+
+.form-actions button:last-child {
+  background: #e96e49;
+  border: 1px solid #e96e49;
+  color: white;
+}
+
+.form-actions button:last-child:hover {
+  background: #d95d3b;
+  transform: translateY(-2px);
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 768px) {
+  .createPost {
+    margin: 15px;
+    padding: 30px 22px 55px;
+  }
+
+  .creat-header .title h1 {
+    font-size: 30px;
+  }
+
+  .creat-header .title img {
+    width: 35px;
+  }
+
+  .create-post-form {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .form-actions {
+    grid-column: 1;
+    margin-top: 0;
+  }
+
+  .form-right textarea {
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .creat-header .title h1 {
+    font-size: 25px;
+  }
+
+  .creat-header p {
+    font-size: 14px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .form-actions button {
+    width: 100%;
+  }
+}
+
