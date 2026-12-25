@@ -62,16 +62,13 @@
 }
 
 
-
-
-
 .header-right {
     display: flex;
   align-items: center;
       gap: 20px;
 }
 .search-button{
-    margin-top: 25px;
+    margin-top: 5px;
     font-size: 30px;
      transition: var(--main-transition);
      cursor: pointer;

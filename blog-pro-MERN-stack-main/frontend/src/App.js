@@ -7,6 +7,7 @@ import Explore from "./pages/explore/Explore";
 import Search from "./pages/search/Search";
 import CreatePost from "./pages/create-post/CreatePost";
 import AdminDashboard from "./pages/admin/AdminDashboard";
+import Postdetails from "./components/postDetails/Postdetails";
 function App() {
 
   return (
@@ -17,6 +18,7 @@ function App() {
         <Route path="/" element={<Home/>}/>
         <Route path="/explore" element={<Explore/>}/>
         <Route path="/create-post" element={<CreatePost/>}/>
+          <Route path="/postDetails/:id" element={<Postdetails/>}/>
         <Route path="/admin-dashboard" element={<AdminDashboard/>}/>
         <Route path="/search" element={<Search/>}/>
         <Route path="/login" element={<Login/>}/>

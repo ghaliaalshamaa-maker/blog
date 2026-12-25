@@ -23,7 +23,7 @@ const ArticleCard = (props) => {
                     <span>{props.readTime} min read</span>
                 </div>
 <Button
-    to={`/post/${props.id}`}
+    to={`/postdeatils/${props.id}`}
     variant="header-outline"
     className="read-more-btn"
 >
